@@ -1,0 +1,165 @@
+
+
+@media (max-width: 600px) {
+
+   
+    .navigation {
+        
+        flex-direction: column; 
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        padding: 10px 0;
+    }
+.ljaw{
+    flex-direction: column;
+}
+.ljaw div{
+    width: auto;
+    padding: 0;
+    justify-content: start;
+
+}
+    .loge {
+        
+        width: 100px; 
+        height: 80px;
+        margin-bottom: 10px;
+    }
+
+    .navigation ul.aykon {
+       
+        flex-direction: column;
+        gap: 0.5rem;
+        padding-top: 5px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navigation ul.aykon li {
+        margin: 5px 0;
+    }
+
+    .navigation a {
+        
+        display: block;
+        padding: 5px 10px;
+    }
+
+    .navigation a:hover {
+        padding: 5px 10px; 
+    }
+
+    .tit {
+      
+        font-size: 1.8rem;
+        padding: 100px 20px 50px 20px;
+        text-align: center;
+    }
+
+ 
+    .About {
+        height: auto; 
+        padding: 20px 10px;
+    }
+    
+    #Abt {
+        font-size: 1.5rem;
+        height: auto;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+    
+    .Ab {
+       
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+        margin: 0 auto;
+        border: none;
+        box-shadow: none;
+    }
+
+    .Ab .text {
+       
+        width: 90%;
+        height: auto;
+        padding: 15px;
+        margin: 0 auto 20px auto;
+        font-size: 1rem;
+        text-align: right; 
+    }
+
+    .Ab .images {
+       
+        width: 90%;
+        height: 300px;
+        margin: 10px auto;
+        background-position: center;
+        background-size: cover;
+    }
+
+    
+    #Program {
+        height: auto;
+        padding-bottom: 30px;
+    }
+img{
+    margin-left: 4rem;
+}
+    .days {
+       
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .one, .two, .three {
+        
+        width: 90%; 
+        height: auto;
+        padding: 15px;
+        margin: 15px 0;
+        box-shadow: 2px 2px 2px 2px rgb(165, 165, 239);
+    }
+    
+    .one article, .two article, .three article {
+        font-size: 1.1rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+        display: block; 
+    }
+
+    .one li, .two li, .three li {
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+    }
+
+   
+    .end {
+       
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .loca, .cont {
+        
+        width: 90%; 
+        height: auto;
+        margin: 15px 0;
+
+    }
+    
+    
+    input#name, input#email, textarea#Message {
+        width: 95%; 
+    }
+
+    button.btn-submit {
+        width: 95%;
+    }
+
+   
+    div.social {
+        margin: 10px 0;
+    }
+}
